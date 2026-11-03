@@ -10,6 +10,7 @@ From there:
 - A mini-timeline above the list shows density over time, colored by whether a bucket contains an error — click or drag across it to set the Time filter instead of typing one.
 - `e` / `w` jump straight to the next error / warning.
 - `f` toggles follow mode — the same idea as `tail -f`, merged live across every file in the family.
+- The current (most recent) file's own lines show first, immediately — older, rotated files stream in afterward in the background (an animated glyph marks it), so opening a big, multi-file family never blocks on reading the whole thing up front. Typing into Filter/Level stays responsive too, even on a multi-million-line family, once everything has loaded.
 
 This works the same way over an SSH connection, reading through that session instead of the local filesystem.
 
